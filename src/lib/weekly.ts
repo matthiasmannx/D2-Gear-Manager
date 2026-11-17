@@ -8,7 +8,7 @@
  * web-research bij.
  */
 
-export const WEEKLY_UPDATED = "2026-11-10"; // YYYY-MM-DD
+export const WEEKLY_UPDATED = "2026-11-17"; // YYYY-MM-DD
 
 export interface WeeklyHighlights {
   nightfall?: { activity: string; weapon: string };
@@ -17,15 +17,15 @@ export interface WeeklyHighlights {
   featuredRaid?: string;
 }
 
-// 10-17 november 2026. Sinds The Edge of Fate is er geen wekelijkse
+// 17-24 november 2026. Sinds The Edge of Fate is er geen wekelijkse
 // Grandmaster Nightfall meer (Nightfalls roteren nu dagelijks); de wekelijkse
 // premium-vanguardactiviteit is de Grandmaster Vanguard Alert.
 // Featured raid/dungeon deze week weggelaten: bron noemt twee raids
-// (Salvation's Edge + Vow of the Disciple) en twee dungeons (Ghosts of the
-// Deep + Prophecy) zonder één duidelijke rotator.
+// (King's Fall + Last Wish) en twee dungeons (Warlord's Ruin + Grasp of
+// Avarice) zonder één duidelijke rotator.
 export const WEEKLY: WeeklyHighlights = {
   nightfall: {
-    activity: "Grandmaster Vanguard Alert: Exodus Crash",
-    weapon: "D.F.A.",
+    activity: "Grandmaster Vanguard Alert: The Arms Dealer",
+    weapon: "Mint Retrograde",
   },
 };
