@@ -8,7 +8,7 @@
  * web-research bij.
  */
 
-export const WEEKLY_UPDATED = "2026-11-17"; // YYYY-MM-DD
+export const WEEKLY_UPDATED = "2026-11-24"; // YYYY-MM-DD
 
 export interface WeeklyHighlights {
   nightfall?: { activity: string; weapon: string };
@@ -17,15 +17,16 @@ export interface WeeklyHighlights {
   featuredRaid?: string;
 }
 
-// 17-24 november 2026. Sinds The Edge of Fate is er geen wekelijkse
+// 24-30 november 2026. Sinds The Edge of Fate is er geen wekelijkse
 // Grandmaster Nightfall meer (Nightfalls roteren nu dagelijks); de wekelijkse
 // premium-vanguardactiviteit is de Grandmaster Vanguard Alert.
 // Featured raid/dungeon deze week weggelaten: bron noemt twee raids
-// (King's Fall + Last Wish) en twee dungeons (Warlord's Ruin + Grasp of
-// Avarice) zonder één duidelijke rotator.
+// (Root of Nightmares + Garden of Salvation) en twee dungeons
+// (Vesper's Host + Duality) die allebei "featured and farmable" zijn,
+// zonder één duidelijke rotator.
 export const WEEKLY: WeeklyHighlights = {
   nightfall: {
-    activity: "Grandmaster Vanguard Alert: The Arms Dealer",
-    weapon: "Mint Retrograde",
+    activity: "Grandmaster Vanguard Alert: Warden of Nothing",
+    weapon: "The Hothead",
   },
 };
