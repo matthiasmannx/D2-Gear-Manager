@@ -8,7 +8,7 @@
  * web-research bij.
  */
 
-export const WEEKLY_UPDATED = "2026-12-01"; // YYYY-MM-DD
+export const WEEKLY_UPDATED = "2026-12-08"; // YYYY-MM-DD
 
 export interface WeeklyHighlights {
   nightfall?: { activity: string; weapon: string };
@@ -17,17 +17,16 @@ export interface WeeklyHighlights {
   featuredRaid?: string;
 }
 
-// 1-8 december 2026. Sinds The Edge of Fate is er geen wekelijkse
+// 8-15 december 2026. Sinds The Edge of Fate is er geen wekelijkse
 // Grandmaster Nightfall meer (Nightfalls roteren nu dagelijks); de wekelijkse
 // premium-vanguardactiviteit is de Grandmaster Vanguard Alert.
 // Featured raid/dungeon deze week weggelaten: bron noemt twee raids
-// (Deep Stone Crypt + Crota's End) en twee dungeons (Spire of the Watcher +
-// Sundered Doctrine) die allebei "featured and farmable" zijn, plus een
-// apart Pantheon-duo (Gahlran + Consecrated Mind), zonder één duidelijke
-// rotator.
+// (Vault of Glass + Salvation's Edge) en twee dungeons (Ghosts of the Deep +
+// The Shattered Throne) die allebei "featured and farmable" zijn, zonder
+// één duidelijke rotator.
 export const WEEKLY: WeeklyHighlights = {
   nightfall: {
-    activity: "Grandmaster Vanguard Alert: Birthplace of the Vile",
-    weapon: "Lotus-Eater",
+    activity: "Grandmaster Vanguard Alert: Defiant Battleground: EDZ",
+    weapon: "Adored",
   },
 };
